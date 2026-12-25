@@ -1,30 +1,13 @@
-# Entrelinhas — como publicar sem programar
+# Entrelinhas — administração pelo GitHub
 
-## Primeira instalação (uma única vez)
+## Atualizar um site existente
+Não apague o repositório nem o ACERVO. Use o ZIP de atualização: extraia e envie seu conteúdo à raiz do repositório, preservando os caminhos. Pelo GitHub Desktop, copie as pastas sobre a cópia local (mescle, não substitua a pasta inteira), confirme o commit e Push origin. O ZIP de atualização não contém documentos de demonstração. Se usar navegador, envie os arquivos nas respectivas pastas e crie as novas pastas conforme necessário. Em Settings > Pages, Source deve ser GitHub Actions. Confira Actions > Publicar Entrelinhas. O script cria .nojekyll automaticamente.
 
-1. Extraia o ZIP no computador. Crie um repositório público no GitHub, com a branch `main`.
-2. Envie os arquivos e pastas extraídos à raiz do repositório. Não envie o ZIP fechado. Confira se `index.html`, `ACERVO`, `scripts` e `.github/workflows/pages.yml` estão presentes. Se o navegador não enviar a pasta oculta `.github`, use **Add file → Create new file**, digite `.github/workflows/pages.yml` e cole o conteúdo do arquivo correspondente do pacote; clique **Commit changes**.
-3. Abra **Settings → Pages**. Em **Source**, selecione **GitHub Actions** (não Deploy from a branch).
-4. Abra **Actions → Publicar Entrelinhas → Run workflow → Run workflow**. Se o GitHub solicitar habilitação das Actions, confirme. Aguarde a marca verde. Em Settings → Pages estará o endereço do site.
+## Publicar textos
+Em ACERVO, escolha Filosofia, Teologia ou Literatura; depois Minha autoria, Minha organização, Minha participação ou Sem minha participação; por fim Com download ou Sem download. Envie PDF, TXT, DOC, DOCX, JPG, JPEG, PNG, WEBP ou URL. Word é convertido automaticamente em PDF para leitura; o original só é publicado se o download estiver autorizado. Para links, crie um arquivo com extensão .url contendo o endereço completo (https:// ou http://) em uma linha. Também aceita atalhos de internet do Windows. Links abrem o site externo e não têm controle de download. A identificação pública é Autor: Anderson Hicher de Paula; Organizador: Anderson Hicher de Paula; Com minha contribuição; ou Sem minha participação, conforme a pasta. O título vem do nome do arquivo. Arquivos antigos nas pastas de download diretamente abaixo da categoria continuam aparecendo como Não classificado; mova-os quando desejar. Mover arquivos pode alterar links e favoritos. Sem download apenas oculta controles, não impede acesso ao arquivo público.
 
-## Publicar um material
+## Recomendar uma leitura
+Em ACERVO/Leituras, crie uma pasta com o título da obra. Envie capa.jpg (ou capa.jpeg, capa.png, capa.webp) e texto.txt (texto simples, preferencialmente UTF-8). No navegador, para criar uma pasta, use Add file > Create new file e digite Título da obra/texto.txt, escreva a recomendação e confirme. Abra a pasta criada e envie a imagem com Add file > Upload files. A publicação aparece após os dois arquivos estarem presentes. Não use PDF para novas recomendações. As recomendações antigas permanecem disponíveis. Use imagens que tenha autorização para publicar.
 
-1. No repositório, abra **Code → ACERVO** e escolha a pasta da área desejada: Filosofia, Teologia, Literatura ou Leituras.
-2. Abra **Com download** para permitir baixar ou **Sem download** para exibir somente a leitura. Clique **Add file → Upload files**.
-3. Arraste o PDF ou TXT para a tela. Use o título desejado como nome do arquivo, por exemplo `Introdução à filosofia.pdf`. Acentos e espaços são aceitos.
-4. Clique **Commit changes**. Confirme na branch main, se solicitado.
-5. Aguarde a execução em **Actions** ficar verde. Atualize o site. A publicação aparecerá automaticamente.
-
-Não é necessário editar o catálogo, instalar Python ou usar comandos. Para recomendações em Leituras, envie um TXT com o texto da recomendação. PDFs em Leituras aparecem como PDFs. Salve textos preferencialmente em UTF-8. Outros formatos não são publicados automaticamente. O GitHub limita uploads pelo navegador a 25 MiB por arquivo.
-
-## Alterar ou retirar um material
-
-- Substituir: envie um novo arquivo com exatamente o mesmo nome, na mesma pasta, e confirme o commit.
-- Renomear: abra o arquivo no GitHub e use a opção de edição/renomeação, quando disponível; alternativamente envie o novo nome e exclua o anterior.
-- Excluir: abra o arquivo, escolha o menu de opções e **Delete file**, depois **Commit changes**.
-
-A data exibida corresponde ao último commit que alterou o arquivo. O título vem do nome do arquivo. Autor, descrição e temas ficam vazios nas inserções automáticas. Os materiais de exemplo também estão nas pastas ACERVO e podem ser excluídos da mesma forma.
-
-## Atenção
-
-A subpasta escolhida controla a exibição do botão de download. Para mudar a permissão, envie o arquivo à outra subpasta e exclua o anterior. Isso não impede salvar, copiar ou acessar os arquivos públicos. Nunca envie documentos privados ou sem autorização. Excluir um arquivo não apaga o histórico Git. A conversão Sans AI não é automática. Não existe gerenciador no site nem nos arquivos-fonte. Apenas colaboradores com permissão de escrita no repositório podem alterar o acervo. Se uma publicação falhar, consulte Actions; o site anterior permanece até uma publicação bem-sucedida.
+## Instalação nova
+Extraia o ZIP completo, envie os arquivos e pastas à raiz de um repositório público (incluindo .github/workflows/pages.yml). Settings > Pages > Source > GitHub Actions. Execute Publicar Entrelinhas em Actions. Depois, cada commit na main dispara a publicação. Não há gerenciador público. Apenas colaboradores com permissão de escrita podem alterar o acervo.
