@@ -1,0 +1,89 @@
+{
+  "Filosofia/Walter Benjamin — roteiro de leitura.pdf": {
+    "id": "roteiro-walter-benjamin",
+    "autor": "Entrelinhas · material de exemplo",
+    "tipo": "pdf",
+    "data": "2026-12-25",
+    "descricao": "Uma introdução à linguagem, experiência, estética e crítica da história, com questões para orientar a pesquisa.",
+    "temas": [
+      "Walter Benjamin",
+      "Filosofia",
+      "História",
+      "Estética"
+    ],
+    "capa": "Pensamento em constelações",
+    "titulo": "Walter Benjamin: roteiro de leitura"
+  },
+  "Teologia/Perguntas para o estudo bíblico.pdf": {
+    "id": "perguntas-para-estudo-biblico",
+    "autor": "Entrelinhas · material de exemplo",
+    "tipo": "pdf",
+    "data": "2026-12-24",
+    "descricao": "Uma ficha de leitura para examinar o contexto histórico, os gêneros literários e as tradições de interpretação.",
+    "temas": [
+      "Bíblia",
+      "Hermenêutica",
+      "Teologia"
+    ],
+    "capa": "Texto, história e interpretação",
+    "titulo": "Perguntas para o estudo bíblico"
+  },
+  "Literatura/A casa das palavras.txt": {
+    "id": "a-casa-das-palavras",
+    "autor": "Entrelinhas · poema de exemplo",
+    "tipo": "texto",
+    "formato": "poesia",
+    "data": "2026-12-23",
+    "descricao": "Um poema breve sobre a memória, o silêncio e a possibilidade de habitar a linguagem.",
+    "temas": [
+      "Poesia",
+      "Memória",
+      "Linguagem"
+    ],
+    "capa": "O que permanece",
+    "titulo": "A casa das palavras"
+  },
+  "Filosofia/Como ler um texto filosófico.txt": {
+    "id": "como-ler-um-texto-filosofico",
+    "autor": "Entrelinhas · material de exemplo",
+    "tipo": "texto",
+    "data": "2026-12-22",
+    "descricao": "Um método em cinco etapas, da identificação do problema à formulação de uma objeção.",
+    "temas": [
+      "Método",
+      "Pesquisa",
+      "Leitura crítica"
+    ],
+    "capa": "Perguntar antes de concluir",
+    "titulo": "Como ler um texto filosófico"
+  },
+  "Leituras/Passagens.txt": {
+    "id": "leitura-recomendada-passagens",
+    "autor": "Walter Benjamin",
+    "tipo": "livro",
+    "data": "2026-12-21",
+    "descricao": "Projeto inacabado que investiga a modernidade por seus objetos, arquitetura, textos e formas de experiência.",
+    "temas": [
+      "Walter Benjamin",
+      "Modernidade",
+      "História"
+    ],
+    "capa": "Paris e a modernidade",
+    "titulo": "Passagens"
+  },
+  "Leituras/Confissões.txt": {
+    "id": "leitura-confissoes",
+    "autor": "Agostinho de Hipona",
+    "tipo": "livro",
+    "data": "2026-12-20",
+    "descricao": "Obra clássica para pensar memória, temporalidade, interioridade e a relação entre filosofia e teologia.",
+    "temas": [
+      "Agostinho",
+      "Tempo",
+      "Memória",
+      "Teologia"
+    ],
+    "capa": "Memória e tempo",
+    "titulo": "Confissões"
+  }
+}

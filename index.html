@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Biblioteca de estudos em filosofia, teologia, literatura e recomendações de leitura.">
+<title>Entrelinhas — Biblioteca de Estudos</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="data/catalogo.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a href="#acervo" class="skip-link">Ir para o acervo</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./" aria-label="Entrelinhas — início"><span class="brand-mark">E.</span><span>entrelinhas <small>biblioteca de estudos</small></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#acervo" data-nav="Todos">Acervo</a>
+      <a href="#acervo" data-nav="Filosofia">Filosofia</a>
+      <a href="#acervo" data-nav="Teologia">Teologia</a>
+      <a href="#acervo" data-nav="Literatura">Literatura</a>
+      <a href="#acervo" data-nav="Leituras">Leituras</a>
+    </nav>
+    <button class="icon-button saved-button" id="open-saved" title="Minha lista de leitura" aria-pressed="false"><span class="bookmark-icon" aria-hidden="true">♡</span><span class="saved-label">Minha lista</span><span id="saved-count" class="counter" hidden>0</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-line"></span> BIBLIOTECA DIGITAL</p>
+        <h1>O conhecimento<br>encontra <em>seu lugar.</em></h1>
+        <p class="hero-description">Um espaço para pesquisar, refletir e ler. Explore materiais de filosofia e teologia, textos literários e caminhos de leitura.</p>
+        <a class="button primary" href="#acervo">Explorar o acervo <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Composição tipográfica de livros e fichas de estudo">
+        <div class="book book-back"><div class="book-line"></div><span>TEOLOGIA</span><b>Tradição<br>e sentido</b><div class="book-rule"></div></div>
+        <div class="book book-mid"><div class="book-line"></div><span>FILOSOFIA</span><b>O pensamento<br>em movimento</b><div class="book-diagram"><i></i><i></i><i></i></div></div>
+        <div class="book book-front"><span>ENTRELINHAS</span><div class="art-symbol">✳</div><b>Leituras<br>que abrem<br>mundos.</b><div class="book-rule"></div><small>ESTUDO & PESQUISA</small></div>
+        <div class="paper-slip">“Ler é também formular perguntas.”<span>— Caderno de estudos</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="subjects container" aria-label="Áreas de conhecimento">
+    <button class="subject" data-category="Filosofia"><span class="subject-icon">Φ</span><span><strong>Filosofia</strong><small>Conceitos, autores e crítica</small></span><span aria-hidden="true">↗</span></button>
+    <button class="subject" data-category="Teologia"><span class="subject-icon">✦</span><span><strong>Teologia</strong><small>Estudos bíblicos e reflexão</small></span><span aria-hidden="true">↗</span></button>
+    <button class="subject" data-category="Literatura"><span class="subject-icon">¶</span><span><strong>Literatura</strong><small>Poemas, poesia e prosa</small></span><span aria-hidden="true">↗</span></button>
+    <button class="subject" data-category="Leituras"><span class="subject-icon">≋</span><span><strong>Leituras</strong><small>Livros e recomendações</small></span><span aria-hidden="true">↗</span></button>
+  </section>
+  <section id="acervo" class="container collection">
+    <div class="section-heading">
+      <div><p class="eyebrow">ACERVO</p><h2>Publicações</h2></div>
+      <span id="result-count" class="result-count" role="status" aria-live="polite"></span>
+    </div>
+    <div class="controls">
+      <label class="search"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar por título, autor ou tema" aria-label="Buscar no acervo"><kbd>Ctrl K</kbd></label>
+      <label class="select-wrap"><span class="sr-only">Formato</span><select id="format"><option value="Todos">Todos os formatos</option><option value="pdf">PDF</option><option value="texto">Texto</option><option value="livro">Recomendação</option></select></label>
+      <label class="select-wrap"><span class="sr-only">Ordenação</span><select id="sort"><option value="recent">Mais recentes</option><option value="title">Título (A–Z)</option><option value="old">Mais antigos</option></select></label>
+    </div>
+    <div class="tabs" role="group" aria-label="Filtrar área">
+      <button class="tab active" data-filter="Todos" aria-pressed="true">Todas</button><button class="tab" data-filter="Filosofia" aria-pressed="false">Filosofia</button><button class="tab" data-filter="Teologia" aria-pressed="false">Teologia</button><button class="tab" data-filter="Literatura" aria-pressed="false">Literatura</button><button class="tab" data-filter="Leituras" aria-pressed="false">Leituras</button>
+    </div>
+    <div id="saved-banner" class="saved-banner" hidden>Minha lista de leitura <button id="clear-saved-mode" class="text-button">Ver todo o acervo</button></div>
+    <div class="cards" id="cards"></div>
+    <div id="empty" class="empty" hidden><h3>Nenhuma publicação encontrada.</h3><p>Tente outra pesquisa ou altere os filtros.</p><button id="reset" class="button secondary">Limpar filtros</button></div>
+  </section>
+  <section id="sobre" class="about container"><div><p class="eyebrow">SOBRE A BIBLIOTECA</p><h2>Um acervo em construção.</h2></div><p>Materiais para estudo, pesquisa e leitura pessoal, organizados por área, tema e formato. As condições de acesso são indicadas em cada publicação.</p></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div class="brand footer-brand"><span class="brand-mark">E.</span><span>entrelinhas <small>biblioteca de estudos</small></span></div><span>Estudo, leitura e pesquisa.</span><div><a href="#sobre">Sobre</a></div></div></footer>
+<dialog id="reader" class="reader-dialog" aria-labelledby="reader-title">
+  <div class="reader-shell"><header class="reader-header"><div><p id="reader-category" class="eyebrow"></p><h2 id="reader-title"></h2><p id="reader-meta" class="reader-meta"></p></div><button class="icon-button close" id="close-reader" aria-label="Fechar leitura">×</button></header>
+  <div id="reader-actions" class="reader-actions"></div><div id="reader-content" class="reader-content"></div></div>
+</dialog>
+<noscript><p class="noscript">Ative o JavaScript para acessar o catálogo interativo.</p></noscript>
+</body>
+</html>
